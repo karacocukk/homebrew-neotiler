@@ -1,6 +1,6 @@
 cask "neotiler" do
-  version "2.4.1"
-  sha256 "c3b7a77f5640ff943a01e95a5188c5a6fa40a9ce334a6b29105049650fd5446e"
+  version "2.4.3"
+  sha256 "f6341785b54c05c825ab78cdaadf6a669686c0a78aacbead130bba1baeb12412"
 
   url "https://github.com/karacocukk/neotiler-mac-window-manager/releases/download/v#{version}/NeoTiler_v#{version}.dmg",
       verified: "github.com/karacocukk/neotiler-mac-window-manager/"
